@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>赛道模拟器 · umamusume-bwiki skill</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0f1115;
+      --card: #1a1d24;
+      --text: #e8eaed;
+      --muted: #9aa0a6;
+      --accent: #7c9cff;
+      --border: #2d323c;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f7f9;
+        --card: #fff;
+        --text: #1a1c21;
+        --muted: #5f6368;
+        --accent: #1a56db;
+        --border: #dadce0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, "Segoe UI", "PingFang SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 1.5rem;
+    }
+    main {
+      max-width: 52rem;
+      margin: 0 auto;
+    }
+    h1 { font-size: 1.35rem; font-weight: 600; margin: 0 0 0.25rem; }
+    .sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+    a.btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.65rem 1.1rem;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    a.btn:hover { filter: brightness(1.08); }
+    a.btn.secondary {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      margin-bottom: 1rem;
+    }
+    .card h2 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin: 0 0 0.5rem; }
+    .card p, .card li { font-size: 0.9rem; color: var(--muted); margin: 0.35rem 0; }
+    .card ul { margin: 0.35rem 0 0 1.1rem; padding: 0; }
+    iframe {
+      width: 100%;
+      height: min(72vh, 640px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--card);
+    }
+    .embed-note { font-size: 0.8rem; color: var(--muted); margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>赛道模拟器（外链）</h1>
+    <p class="sub">本页随 Cursor Skill <code>umamusume-bwiki</code> 分发，用于一键打开第三方 Uma Race Emulator。</p>
+
+    <div class="actions">
+      <a class="btn" href="http://race.wf-calc.net/" target="_blank" rel="noopener noreferrer">打开 · 单马赛道模拟</a>
+      <a class="btn secondary" href="http://race.wf-calc.net/#/team-race" target="_blank" rel="noopener noreferrer">打开 · 团队竞技场路线</a>
+      <a class="btn secondary" href="https://wiki.biligame.com/umamusume/%E7%AE%80%E4%B8%AD%E8%B5%9B%E9%81%93%E6%A8%A1%E6%8B%9F%E5%99%A8" target="_blank" rel="noopener noreferrer">BWIKI · 简中说明</a>
+    </div>
+
+    <div class="card">
+      <h2>说明</h2>
+      <p>工具作者：砂井里键；结果仅为参考，与游戏内机制可能有偏差。详见站内「注意事項」。</p>
+      <ul>
+        <li>若下方嵌入区域为空白，请用上方按钮在浏览器新标签页打开（部分环境会拦截 iframe）。</li>
+        <li>简中 WIKI 条目通常指向「团队竞技场」对应路由。</li>
+        <li>与 Cursor Skill 配合：先在站内选好赛道后点 <strong>エクスポート</strong>，把 JSON 与面板截图一并交给 AI；AI 只改参数再 <strong>インポート → このツールから</strong> 粘贴。详见同目录 <code>simulator-workflow.md</code>。</li>
+      </ul>
+    </div>
+
+    <iframe
+      title="Uma Race Emulator"
+      src="http://race.wf-calc.net/"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+    <p class="embed-note">嵌入源：race.wf-calc.net（HTTP）。若你的浏览器阻止混合内容或 X-Frame-Options，请改用按钮新开标签页。</p>
+  </main>
+</body>
+</html>
