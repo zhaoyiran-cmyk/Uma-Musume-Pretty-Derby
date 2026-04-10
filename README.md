@@ -25,11 +25,13 @@
 用 Playwright 驱动本地构建的 `uma-clock-emu/dist`，读入 wf-calc `version: 2` JSON，批量模拟并输出统计；支持 `--curve`、`compare-two.mjs` 等。详见 **[uma-race-cli/README.md](uma-race-cli/README.md)**。
 
 ```bash
+# 可选：在本仓库根目录下克隆 urakagi/uma-clock-emu 为文件夹 uma-clock-emu 并构建 dist（与 CLI 默认 --dist 一致）
 cd uma-race-cli
 npm install
-# 需先在同级目录构建 uma-clock-emu 的 dist，见 CLI README
 node simulate.mjs examples/aston-chukyo-1200.json --epochs 50
 ```
+
+若 `uma-clock-emu` 不在默认路径，使用 `node simulate.mjs ... --dist /path/to/dist`（见 `uma-race-cli/README.md`）。
 
 ## 许可
 
