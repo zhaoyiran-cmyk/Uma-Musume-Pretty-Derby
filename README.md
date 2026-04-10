@@ -2,6 +2,8 @@
 
 面向 [Cursor](https://cursor.com) 的 **Agent Skill**：协助解读 Bilibili 赛马娘 BWIKI、简中育成面板与 [wf-calc / uma-clock-emu](http://race.wf-calc.net/) 赛道模拟器的导入导出 JSON 工作流。
 
+**仓库**：<https://github.com/zhaoyiran-cmyk/Uma-Musume-Pretty-Derby>
+
 ## 安装（本机使用）
 
 1. 克隆本仓库（或下载 ZIP 解压）。
