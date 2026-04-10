@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "epochs": 40,
+  "names": ["真弓快车", "西野花"],
+  "horses": [
+    {
+      "version": 2,
+      "status": {
+        "speed": "1613",
+        "stamina": "411",
+        "power": "1103",
+        "guts": "922",
+        "wisdom": "1121",
+        "condition": "2",
+        "style": "2",
+        "distanceFit": "S",
+        "surfaceFit": "A",
+        "styleFit": "S"
+      },
+      "track": {
+        "location": "10007",
+        "course": "10701",
+        "surfaceCondition": "1"
+      },
+      "hasSkillIds": [],
+      "selectedUnique": 100871,
+      "uniqueLevel": 5,
+      "emulations": []
+    },
+    {
+      "version": 2,
+      "status": {
+        "speed": "1595",
+        "stamina": "453",
+        "power": "1174",
+        "guts": "955",
+        "wisdom": "1083",
+        "condition": "2",
+        "style": "2",
+        "distanceFit": "S",
+        "surfaceFit": "A",
+        "styleFit": "A"
+      },
+      "track": {
+        "location": "10007",
+        "course": "10701",
+        "surfaceCondition": "1"
+      },
+      "hasSkillIds": [],
+      "selectedUnique": 110261,
+      "uniqueLevel": 5,
+      "emulations": []
+    }
+  ]
+}

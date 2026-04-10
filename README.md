@@ -1,44 +1,35 @@
-# umamusume-bwiki — Cursor Agent Skill
+# Uma-Musume-Pretty-Derby
 
-面向 [Cursor](https://cursor.com) 的 **Agent Skill**：协助解读 Bilibili 赛马娘 BWIKI、简中育成面板与 [wf-calc / uma-clock-emu](http://race.wf-calc.net/) 赛道模拟器的导入导出 JSON 工作流。
+赛马娘相关工具集：**Cursor Agent Skill（BWIKI + wf-calc 工作流）** + **本地无头赛道模拟 CLI**（[urakagi/uma-clock-emu](https://github.com/urakagi/uma-clock-emu) / race.wf-calc.net 同源逻辑）。
 
 **仓库**：<https://github.com/zhaoyiran-cmyk/Uma-Musume-Pretty-Derby>
 
-## 安装（本机使用）
+## 1. Cursor Skill（仓库根目录）
 
-1. 克隆本仓库（或下载 ZIP 解压）。
-2. 将整个文件夹复制到 Cursor 技能目录，**文件夹名保持 `umamusume-bwiki`**：
-   - **Windows**：`%USERPROFILE%\.cursor\skills\umamusume-bwiki\`
-   - **macOS / Linux**：`~/.cursor/skills/umamusume-bwiki/`
-3. 重启 Cursor 或刷新 Skills 列表。
+面向 [Cursor](https://cursor.com) 的 **Agent Skill**：解读 BWIKI、简中育成面板与 wf-calc 导入导出 JSON。
 
-目录内应至少包含：`SKILL.md`、`simulator-workflow.md`、`reference.md`、`simulator.html`。
+**安装**：将仓库克隆后，把**根目录下** `SKILL.md`、`simulator-workflow.md`、`reference.md`、`simulator.html` 所在文件夹整体复制到：
 
-## 仓库内容
+- **Windows**：`%USERPROFILE%\.cursor\skills\umamusume-bwiki\`（文件夹名需为 `umamusume-bwiki`）
+- **macOS / Linux**：`~/.cursor/skills/umamusume-bwiki/`
 
 | 文件 | 作用 |
 |------|------|
-| `SKILL.md` | Skill 元数据与触发说明（YAML front matter + 正文） |
-| `simulator-workflow.md` | 截图 → 导出底稿 → 改 `status` → 再导入 的逐步说明 |
-| `reference.md` | BWIKI / 模拟器相关链接备忘 |
-| `simulator.html` | 本地打开即可跳转或嵌入 `race.wf-calc.net` |
+| `SKILL.md` | Skill 元数据与触发说明 |
+| `simulator-workflow.md` | 截图 → 导出底稿 → 改 `status` → 再导入 |
+| `reference.md` | BWIKI / 模拟器链接备忘 |
+| `simulator.html` | 本地打开跳转 `race.wf-calc.net` |
 
-## 上传到 GitHub（你自己操作）
+## 2. 无头模拟 CLI（`uma-race-cli/`）
 
-1. 在 GitHub 上 **New repository**（例如 `umamusume-bwiki`），不要勾选自动添加 README（本仓库已有）。
-2. 在本地：
+用 Playwright 驱动本地构建的 `uma-clock-emu/dist`，读入 wf-calc `version: 2` JSON，批量模拟并输出统计；支持 `--curve`、`compare-two.mjs` 等。详见 **[uma-race-cli/README.md](uma-race-cli/README.md)**。
 
 ```bash
-cd /path/to/umamusume-bwiki
-git init
-git add .
-git commit -m "Initial commit: Cursor skill umamusume-bwiki"
-git branch -M main
-git remote add origin https://github.com/<你的用户名>/<仓库名>.git
-git push -u origin main
+cd uma-race-cli
+npm install
+# 需先在同级目录构建 uma-clock-emu 的 dist，见 CLI README
+node simulate.mjs examples/aston-chukyo-1200.json --epochs 50
 ```
-
-3. 可选：在仓库 **About** 里加话题 `cursor`, `agent-skills`, `umamusume`。
 
 ## 许可
 

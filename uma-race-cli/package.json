@@ -1,0 +1,16 @@
+{
+  "name": "uma-race-cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Headless race simulation via urakagi/uma-clock-emu + Playwright",
+  "scripts": {
+    "simulate": "node simulate.mjs",
+    "same-field": "node simulate-same-field.mjs",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0",
+    "serve": "^14.2.4"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "status": {
+    "speed": "1397",
+    "stamina": "719",
+    "power": "1041",
+    "guts": "755",
+    "wisdom": "1068",
+    "condition": "2",
+    "style": "4",
+    "distanceFit": "S",
+    "surfaceFit": "A",
+    "styleFit": "A"
+  },
+  "track": {
+    "location": "10006",
+    "course": "10602",
+    "surfaceCondition": "1"
+  },
+  "hasSkillIds": [],
+  "selectedUnique": 120031,
+  "uniqueLevel": 5,
+  "emulations": []
+}
